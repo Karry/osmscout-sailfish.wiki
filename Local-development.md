@@ -1,1 +1,48 @@
-TODO
+
+For development tasks like debugging, memory and performance profiling 
+is helpful to run application locally. 
+When you start application with `--desktop` switch, it will use 
+`desktop.qml` UI. You don't need `Sailfish.Silica` components on your machine.
+
+First, you need to install libsailfishapp locally:
+
+```
+git clone https://github.com/sailfish-sdk/libsailfishapp.git
+cd libsailfishapp
+mkdir build
+cd build
+qmake-qt5 ..
+make -j `nproc`
+sudo make install
+```
+
+Then you can compile osmscout-sailfish:
+
+```
+mkdir -p build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Debug -DQT_QML_DEBUG=yes -DOSMSCOUT_ENABLE_SSE=true ..
+make -j `nproc`
+./harbour-osmscout --desktop 
+```
+
+### Tunning examples
+ * Qml profiler
+```
+./harbour-osmscout --desktop --qmljsdebugger=port:12345
+```
+ * Memory leak detection
+```
+valgrind -v --track-origins=yes --leak-check=full --show-leak-kinds=all ./harbour-osmscout --desktop
+```
+ * Heap usage profiling
+```
+LD_PRELOAD=/usr/local/lib/libtcmalloc.so HEAPPROFILE=./heap-profile ./harbour-osmscout --desktop 
+# convert all samples to svg
+find  . -name \*.heap -exec bash -c "pprof -svg harbour-osmscout {} | tee {}.svg" \;
+```
+
+ * Debug Qt renderer timing
+```
+QSG_RENDER_TIMING=1 ./harbour-osmscout --desktop
+```
