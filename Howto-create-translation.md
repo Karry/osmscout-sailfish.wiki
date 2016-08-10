@@ -15,4 +15,4 @@ Open generated file in Qt Linguist
 /usr/lib/x86_64-linux-gnu/qt5/bin/linguist translations/cs.ts
 ```
 
-Translate all phrases to your language, save it and commit & push final file to your github fork. As a final step, create merge request on Github.
+Translate all phrases to your language, save it and commit & push final file to your GitHub fork. As a final step, create merge request on GitHub.
