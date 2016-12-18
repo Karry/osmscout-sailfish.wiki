@@ -15,4 +15,9 @@ Open generated file in Qt Linguist
 /usr/lib/x86_64-linux-gnu/qt5/bin/linguist translations/cs.ts
 ```
 
-Translate all phrases to your language, save it and commit & push final file to your GitHub fork. As a final step, create merge request on GitHub.
+Translate all phrases to your language, save it and commit & push final file to your GitHub fork. As a final step, add your translation to `LANG_FILES` list in `CMakeLists.txt` and create merge request on GitHub.
+
+## Localise country list in map downloader
+
+Localised country list is provided by download server (application is sending current locale as part of list request). When you want to provide localised list of countries, create merge request with updates for `l10n` table : https://github.com/Karry/osmscout-scripts/blob/master/web/database.sql
+
