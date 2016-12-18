@@ -15,7 +15,10 @@ Open generated file in Qt Linguist
 /usr/lib/x86_64-linux-gnu/qt5/bin/linguist translations/cs.ts
 ```
 
-Translate all phrases to your language, save it and commit & push final file to your GitHub fork. As a final step, add your translation to `LANG_FILES` list in `CMakeLists.txt` and create merge request on GitHub.
+Translate all phrases to your language, 
+add your translation file to `LANG_FILES` list in [`CMakeLists.txt`](https://github.com/Karry/osmscout-sailfish/blob/master/CMakeLists.txt#L205)
+and commit & push final file to your GitHub fork. 
+As a final step create merge request on GitHub.
 
 ## Localise country list in map downloader
 
