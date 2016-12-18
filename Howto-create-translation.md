@@ -16,8 +16,8 @@ Open generated file in Qt Linguist
 ```
 
 Translate all phrases to your language, 
-add your translation file to `LANG_FILES` list in [`CMakeLists.txt`](https://github.com/Karry/osmscout-sailfish/blob/master/CMakeLists.txt#L205)
-and commit & push final file to your GitHub fork. 
+add your translation file to `LANG_FILES` list in [`CMakeLists.txt`](https://github.com/Karry/osmscout-sailfish/blob/master/CMakeLists.txt#L205), 
+commit & push all changes to your GitHub fork. 
 As a final step create merge request on GitHub.
 
 ## Localise country list in map downloader
