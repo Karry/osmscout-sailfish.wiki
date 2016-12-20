@@ -15,5 +15,5 @@ So, keep in mind that:
  - **Online map providers** can identify requests from unique device
    and log what places you are seeing (what map tiles you are downloading).
  - **Offline map providers** can identify requests from unique device, 
-   log your language used on device (for localise map list) and log
-   maps that you are downloading.
+   log your language used on device (it is required for localise map list) 
+   and log maps that you are downloading.
