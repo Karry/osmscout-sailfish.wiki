@@ -2,7 +2,7 @@
 Like other programs that are using online services, OSM Scout sends 
 some sort of information to the servers. We as OSM Scout developers 
 promise that application will not send your location or other sensitive 
-data until it is not necessary from service nature.
+data until it is not necessary from the service nature.
 
 Servers can log every your request and use cookies to track 
 requests from unique device (and majority of providers do that 
