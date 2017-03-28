@@ -9,7 +9,7 @@ First, you need to install libsailfishapp locally:
 ```
 git clone https://github.com/sailfish-sdk/libsailfishapp.git
 cd libsailfishapp
-git checkout tags/0.0.5 -b 0.0.5
+git checkout tags/0.0.6 -b 0.0.6
 mkdir build
 cd build
 qmake PREFIX=/usr/ ..
