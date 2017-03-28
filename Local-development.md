@@ -9,9 +9,10 @@ First, you need to install libsailfishapp locally:
 ```
 git clone https://github.com/sailfish-sdk/libsailfishapp.git
 cd libsailfishapp
+git checkout tags/0.0.5 -b 0.0.5
 mkdir build
 cd build
-qmake-qt5 ..
+qmake PREFIX=/usr/ ..
 make -j `nproc`
 sudo make install
 ```
