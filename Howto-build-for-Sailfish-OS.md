@@ -22,7 +22,7 @@ cd osmscout-sailfish
   * Start *Mer SDK* and *SailfishOS Emulator* virtual machines:
 ```
 VBoxManage startvm "SailfishOS Emulator" 
-VBoxHeadless -startvm "MerSDK"
+VBoxHeadless -startvm "Sailfish OS Build Engine"
 ```
  * Connect to SDK vm
 ```
