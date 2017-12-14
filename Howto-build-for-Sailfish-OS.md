@@ -12,12 +12,8 @@ If something don't work for you, read carefully following articles:
 ```
 mkdir -p ~/SailfishOS/projects/
 cd ~/SailfishOS/projects/
-git co https://github.com/Karry/osmscout-sailfish.git osmscout-sailfish
+git clone --recursive https://github.com/Karry/osmscout-sailfish.git osmscout-sailfish
 cd osmscout-sailfish
-```
-  * Download dependencies (osmscout and marisa libraries):
-```
-./scripts/download-dependencies.sh
 ```
   * Start *Mer SDK* and *SailfishOS Emulator* virtual machines:
 ```

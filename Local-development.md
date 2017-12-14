@@ -20,6 +20,9 @@ sudo make install
 Then you can compile osmscout-sailfish:
 
 ```
+git clone --recursive https://github.com/Karry/osmscout-sailfish.git osmscout-sailfish
+cd osmscout-sailfish
+
 mkdir -p build
 cd build
 cmake -DCMAKE_BUILD_TYPE=Debug -DQT_QML_DEBUG=yes -DOSMSCOUT_ENABLE_SSE=true ..
