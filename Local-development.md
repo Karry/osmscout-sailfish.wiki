@@ -2,7 +2,8 @@
 For development tasks like debugging, memory and performance profiling 
 is helpful to run application locally. 
 When you start application with `--desktop` switch, it will use 
-`desktop.qml` UI. You don't need `Sailfish.Silica` components on your machine.
+`desktop.qml` with desktop Qt Quick UI. 
+You don't need `Sailfish.Silica` components on your machine.
 
 First, you need to install libsailfishapp locally:
 
