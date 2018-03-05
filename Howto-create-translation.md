@@ -3,7 +3,7 @@ and server resources (country list of downloadable maps).
 
 ## Application UI  
 
-are two ways howto translate UI, via [transifex service](https://www.transifex.com)
+There are two ways howto translate UI, via [transifex service](https://www.transifex.com)
 or via Github merge request.
 
 ### Transifex
