@@ -45,8 +45,8 @@ cp translations/en.ts translations/<language>.ts
 ```
 
 Translate all phrases to your language via **linguist** tool, 
-and add your translation file to `LANG_FILES` list in 
-[`CMakeLists.txt`](https://github.com/Karry/osmscout-sailfish/blob/master/CMakeLists.txt#L205), 
+and add your translation file to `TRANSLATION_TS_FILES` list in 
+[`CMakeLists.txt`](https://github.com/Karry/osmscout-sailfish/blob/master/CMakeLists.txt#L276), 
 commit & push all changes to your GitHub fork. 
 As a final step create merge request on GitHub.
 
