@@ -8,7 +8,7 @@ or via Github merge request.
 
 ### Transifex
 
-Just open this link: https://www.transifex.com/osm-scout/osm-scout/translate/ 
+Just open this link: https://www.transifex.com/osm-scout/osm-scout/ 
 and translate unfinished phrases for your language. When you are finish, 
 it is a good idea to create Github issue, author needs to pull Transifex translations
 into git repository manually.
