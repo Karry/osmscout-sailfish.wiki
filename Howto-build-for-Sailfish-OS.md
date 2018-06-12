@@ -26,6 +26,15 @@ VBoxHeadless -startvm "Sailfish OS Build Engine"
 ```
 ssh mersdk@localhost -p 2222 -i ~/SailfishOS/vmshare/ssh/private_keys/engine/mersdk
 ```
+### Prepare libraries
+
+Mb2 mapping don't contains gcc libraries like `libgomp.so` (GNU [OpenMP](https://www.openmp.org/) implementation), to make it available for OSM Scout, we have to make following hack.
+
+```
+. /etc/os-release
+sudo cp /srv/mer/toolings/SailfishOS-${VERSION_ID}/opt/cross/armv7hl-meego-linux-gnueabi/lib/libgomp.so.1.0.0  /srv/mer/targets/SailfishOS-${VERSION_ID}-armv7hl/usr/lib/libgomp.so.1
+sudo cp /srv/mer/toolings/SailfishOS-${VERSION_ID}/usr/lib/libgomp.so.1.0.0  /srv/mer/targets/SailfishOS-${VERSION_ID}-i486/usr/lib/libgomp.so.1
+```
 
 ### Build rpm packages
 
