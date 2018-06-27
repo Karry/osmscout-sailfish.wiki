@@ -40,9 +40,9 @@ sudo cp /srv/mer/toolings/SailfishOS-${VERSION_ID}/usr/lib/libgomp.so.1.0.0  /sr
 
  * Build rpm packages inside SDK vm:
 ```
-cd /home/src1/osmscout-sailfish/
-mb2 -t SailfishOS-i486 build
-mb2 -t SailfishOS-armv7hl build
+cd /home/mersdk/share/SailfishOS/projects/osmscout-sailfish
+mb2 -t SailfishOS-2.2.0.29-i486 build
+mb2 -t SailfishOS-2.2.0.29-armv7hl build
 ```
 When this step was successful (it should), you win already - you may copy generated
 rpm package (`~/SailfishOS/projects/osmscout-sailfish/RPMS/`) to your device
@@ -56,20 +56,20 @@ you may run build steps separately. First of all, install necessary tools.
  * Install cmake and elf tools in SDK vm:
  
 ```
-sb2 -t SailfishOS-armv7hl -m sdk-install -R zypper in cmake patchelf chrpath
-sb2 -t SailfishOS-i486    -m sdk-install -R zypper in cmake patchelf chrpath
+sb2 -t SailfishOS-2.2.0.29-armv7hl -m sdk-install -R zypper in cmake patchelf chrpath
+sb2 -t SailfishOS-2.2.0.29-i486    -m sdk-install -R zypper in cmake patchelf chrpath
 ```
  * Compile project inside SDK vm:
 ```
-cd /home/src1/osmscout-sailfish/
+cd /home/mersdk/share/SailfishOS/projects/osmscout-sailfish
 mkdir -p build-SailfishOS-i486
 cd build-SailfishOS-i486
-sb2 -t SailfishOS-i486 -m sdk-build cmake ..
-sb2 -t SailfishOS-i486 -m sdk-build make
+sb2 -t SailfishOS-2.2.0.29-i486 -m sdk-build cmake ..
+sb2 -t SailfishOS-2.2.0.29-i486 -m sdk-build make
 
-cd /home/src1/osmscout-sailfish/
+cd /home/mersdk/share/SailfishOS/projects/osmscout-sailfish
 mkdir -p build-SailfishOS-armv7hl
 cd build-SailfishOS-armv7hl
-sb2 -t SailfishOS-armv7hl -m sdk-build cmake ..
-sb2 -t SailfishOS-armv7hl -m sdk-build make
+sb2 -t SailfishOS-2.2.0.29-armv7hl -m sdk-build cmake ..
+sb2 -t SailfishOS-2.2.0.29-armv7hl -m sdk-build make
 ```
