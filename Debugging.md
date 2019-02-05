@@ -67,6 +67,6 @@ set debug-file-directory sysroot-dir/usr/lib/debug/
 set sysroot sysroot-dir
 # setup path to source code
 set substitute-path /home/mersdk/share/SailfishOS/projects/ $(HOME)/SailfishOS/projects/
-target remote jolla:1234
+target remote jolla:12345
 continue
 ```
