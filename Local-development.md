@@ -31,11 +31,18 @@ make -j `nproc`
 ./harbour-osmscout --desktop 
 ```
 
-### Tunning examples
- * Qml profiler
+### Tuning examples
+ * Qml profiler on computer
 ```
-./harbour-osmscout --desktop --qmljsdebugger=port:12345
+./harbour-osmscout --desktop -qmljsdebugger=port:1234
 ```
+
+ * Qml profiler on Sailfish OS device:
+```bash
+/usr/bin/harbour-osmscout -qmljsdebugger=port:1234,block,services:CanvasFrameRate,EngineControl,DebugMessages
+```
+Then use QtCreator action "Analyze", "QML Profiler (Attach to Waiting Application)" and connect to device port 1234...
+
  * Memory leak detection
 ```
 valgrind -v --track-origins=yes --leak-check=full --show-leak-kinds=all ./harbour-osmscout --desktop
