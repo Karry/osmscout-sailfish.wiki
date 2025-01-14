@@ -33,7 +33,7 @@ Translate phrases, save file and create Github merge request with changes.
 
 ### When your language is missing
 
-Simplest way is create Github issue and wait for author for creating resources
+Simplest way is to create Github issue and wait for author for creating resources
 for new language.
 
 Or you can proactively create it and prepare merge request.
@@ -49,12 +49,4 @@ and add your translation file to `TRANSLATION_TS_FILES` list in
 [`CMakeLists.txt`](https://github.com/Karry/osmscout-sailfish/blob/master/CMakeLists.txt#L276), 
 commit & push all changes to your GitHub fork. 
 As a final step create merge request on GitHub.
-
-## Localise country list in map downloader
-
-Localised country list is provided by download server 
-(application is sending current locale as part of list request). 
-When you want to provide localised list of countries, 
-create merge request with updates for `l10n` 
-table : https://github.com/Karry/osmscout-scripts/blob/master/web/database.sql
 
